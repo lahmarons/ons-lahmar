@@ -5,7 +5,8 @@ En ligne : https://ons-lahmar.vercel.app
 ![Page d'accueil du portfolio](apercu.png)
 
 Site d'une seule page en HTML, CSS et JavaScript, sans framework ni étape de compilation. On y
-trouve mes projets (avec une fiche détaillée pour chacun), mes stages, mes compétences et mon CV.
+trouve mes projets (avec une fiche détaillée pour chacun), mes stages, ma formation, mes certifications,
+mes compétences et mon CV.
 
 | Fichier | Contenu |
 |---|---|
