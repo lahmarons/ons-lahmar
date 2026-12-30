@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ons Lahmar, portfolio</title>
+<meta name="description" content="Ons Lahmar, élève ingénieure en génie logiciel. Projets, stages et compétences. Stage PFE de 6 mois dès février 2027.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://ons-lahmar.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Ons Lahmar, élève ingénieure full stack et IA">
+<meta property="og:description" content="Dix projets, trois stages. Stage PFE de 6 mois dès février 2027.">
+<meta property="og:url" content="https://ons-lahmar.vercel.app/">
+<meta property="og:image" content="https://ons-lahmar.vercel.app/apercu.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@400;500;600&family=Poppins:wght@400;600;700;800&display=swap">
+<style>
+:root{--red:#dd0f1f;--red2:#b30a17;--rose:#fdeced;--ink:#13151b;--gris:#555966;--fond:#f6f6f8;--trait:#e6e6ea}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700;letter-spacing:-.01em}h3{font-size:17px;font-weight:600;line-height:1.3}
+p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+svg{display:block}.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.w{max-width:1220px;margin-inline:auto;padding-inline:clamp(16px,3vw,32px)}
+section{padding-block:clamp(44px,6vw,84px)}
+.eye{display:flex;align-items:center;gap:12px;color:var(--red);font-weight:600;font-size:15px;margin-bottom:10px}.eye::after{content:"";width:44px;height:2px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:10px 22px;border-radius:99px;border:1.5px solid var(--red);background:var(--red);color:#fff;font:600 15px/1.2 Inter,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn.o{background:#fff;color:var(--ink);border-color:#c9cad1}.btn.o:hover{border-color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags li{font-size:13px;line-height:1.3;padding:5px 10px;border-radius:99px;background:var(--fond);border:1px solid var(--trait)}
+.main{font-family:Caveat,cursive;font-weight:700}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.4 3.7-7 8-7s7.400 2.600 8 7"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.500h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></symbol>
+<symbol id="tools" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.500 4l-3 16"/></symbol>
+<symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.500 14-1.500 7 5-3 5 3-1.500-7"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path d="M5 3h4l1.500 5L8 10a12 12 0 0 0 6 6l2-2.500 5 1.500v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="lang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+<symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 4-6 3-11 7.500"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 5 5"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="ticket" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4zM14 6v2M14 11v2M14 16v2"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4M14 3l5 5v3M14 3v5h5"/><circle cx="16" cy="16" r="3"/><path d="m18.500 18.500 2.500 2.500"/></symbol>
+<symbol id="coin" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.700 3.100 3 7 3s7-1.300 7-3V6M5 12v6c0 1.700 3.100 3 7 3s7-1.300 7-3v-6"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20h16M7 20v-7M12 20V5M17 20v-10"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 4v-4H4zM8 9h8M8 12h5"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 5 5.500V11c0 4.800 2.900 8.300 7 10 4.100-1.700 7-5.200 7-10V5.500z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="rot" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.300L20 9M20 4v5h-5"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4zM9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="ol" viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="#dd0f1f"/><circle cx="19" cy="24" r="8.500" fill="none" stroke="#fff" stroke-width="4.500"/><path d="M34 13.500v20h6" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<pattern id="pts" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.400" fill="#f3a5ab"/></pattern>
+</defs></svg>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--trait)}
+.nav .w{display:flex;align-items:center;gap:24px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font:700 17px/1.2 Poppins,sans-serif;white-space:nowrap}.logo svg{width:42px;height:42px}.logo small{display:block;font:400 13px/1.3 Inter,sans-serif;color:var(--gris)}
+.nav nav{margin-inline:auto;overflow-x:auto}.nav ul{display:flex;gap:4px}.nav li{flex:none}.nav li a{display:block;padding:12px 13px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:none;white-space:nowrap;position:relative}.nav li a:hover{color:var(--red)}.nav li a[aria-current]{color:var(--red)}.nav li a[aria-current]::after{content:"";position:absolute;left:13px;right:13px;bottom:6px;height:2px;background:var(--red)}
+@media(max-width:940px){.nav .w{flex-wrap:wrap;gap:0 16px;padding-block:10px 0}.nav nav{order:3;width:100%;margin:0 -13px}.nav .btn{margin-left:auto}html{scroll-padding-top:128px}}
+</style>
+<header class="nav"><div class="w">
+  <a class="logo" href="#accueil"><svg aria-hidden="true"><use href="#ol"/></svg><span>Ons Lahmar<small>Full stack et IA</small></span></a>
+  <nav aria-label="Sections"><ul><li><a href="#accueil" aria-current="true">Accueil</a></li><li><a href="#apropos">À propos</a></li><li><a href="#projets">Projets</a></li><li><a href="#experience">Expérience</a></li><li><a href="#competences">Compétences</a></li></ul></nav>
+  <a class="btn" href="#contact">Me contacter<svg class="i"><use href="#arr"/></svg></a>
+</div></header>
+
+<main>
+<style>
+.hero{padding:0;overflow:hidden;background:linear-gradient(100deg,#fff 40%,#f4f4f7)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.080fr);gap:20px;align-items:end;position:relative}
+.hero .txt{align-self:center;padding-block:clamp(36px,5vw,72px)}
+.hero h1{font-size:clamp(46px,6.300vw,80px);font-weight:800;letter-spacing:-.025em;line-height:1}
+.hero .hi{font-size:19px;color:var(--gris);margin-bottom:6px}
+.hero .role{font:400 clamp(24px,3vw,37px)/1.2 Poppins,sans-serif;margin:12px 0 18px}.hero .role b{color:var(--red);font-weight:700}
+.hero .bio{max-width:50ch;color:var(--gris);font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 24px}
+.soc{display:flex;flex-wrap:wrap;gap:6px 22px}.soc a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);font-weight:500;font-size:15px;text-decoration:none}.soc a:hover{color:var(--red)}
+.stage{position:relative;height:clamp(420px,45vw,590px)}
+.stage>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.stage img{position:absolute;bottom:0;left:40%;transform:translateX(-50%);height:91%;width:auto;max-width:none;display:block}
+.stage .main{position:absolute;right:-6px;top:9%;width:172px;font-size:clamp(27px,2.700vw,38px);line-height:1.02;transform:rotate(-7deg);text-align:center}
+.stage .main svg{width:92%;margin:4px auto 0;color:var(--red)}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr;gap:0}.hero .txt{padding-bottom:8px}.stage{height:min(94vw,470px)}.hero h1{font-size:clamp(46px,13vw,72px)}}
+@media(max-width:560px){.stage img{left:36%}.stage>svg{left:-5%}.stage .main{width:96px;font-size:23px;top:3%;right:-4px}}
+</style>
+<section class="hero" id="accueil"><div class="w">
+  <div class="txt">
+    <p class="hi">Bonjour, je suis</p>
+    <h1>Ons Lahmar</h1>
+    <p class="role"><b>Full stack et IA</b>, élève ingénieure en génie logiciel</p>
+    <p class="bio">Je conçois des applications web et mobiles, des API et des outils d'IA, et j'écris les tests qui vont avec.</p>
+    <div class="acts"><a class="btn" href="#projets">Voir mes projets<svg class="i"><use href="#arr"/></svg></a><a class="btn o" href="cv-ons-lahmar.pdf" download>Télécharger mon CV<svg class="i"><use href="#dl"/></svg></a></div>
+    <div class="soc"><a href="https://github.com/lahmarons"><svg class="i"><use href="#branch"/></svg>GitHub</a><a href="https://www.linkedin.com/in/lahmarons"><svg class="i"><use href="#link"/></svg>LinkedIn</a></div>
+  </div>
+  <div class="stage">
+    <svg viewBox="28 0 640 590" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <path d="M560 60c90 60 130 190 110 330-14 100-60 160-90 210H330c-60-160-30-330 60-460C430 80 500 30 560 60z" fill="#e9e9ee"/>
+      <path d="M92 156c10-70 62-104 140-112 90-8 176-16 226 40 42 48 44 130 58 214 16 100 26 200 6 302H92C44 500 78 260 92 156z" fill="#dd0f1f"/>
+      <path d="M92 156c10-70 62-104 140-112 20-2 40-4 60-5C200 90 150 230 140 600H92C44 500 78 260 92 156z" fill="#b30a17" opacity=".55"/>
+      <rect x="-6" y="410" width="80" height="112" fill="url(#pts)"/>
+      <g fill="none" stroke="#dd0f1f" stroke-width="5" stroke-linecap="round"><path d="M34 92 8 74M52 66 38 36M22 122l-30-2"/></g>
+    </svg>
+    <img src="portrait.webp" width="890" height="934" alt="Portrait d'Ons Lahmar, souriante">
+    <p class="main">Stage PFE<br>dès février<br>2027<svg viewBox="0 0 140 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M4 9C40 3 92 2 136 6"/></svg></p>
+  </div>
+</div></section>
+
+<style>
+.sk{background:#fff;border-block:1px solid var(--trait);padding-block:clamp(36px,4vw,56px)}
+.sk .w{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sk h2{font-size:clamp(25px,2.500vw,31px)}.sk .w>div>p:not(.eye){color:var(--gris);margin:10px 0 18px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tiles li{border:1px solid var(--trait);border-radius:18px;padding:18px;box-shadow:0 8px 24px #13151b0a;display:grid;grid-template-columns:46px minmax(0,1fr);gap:4px 14px;align-items:center}
+.tiles .ic{width:46px;height:46px;border-radius:13px;background:var(--rose);color:var(--red);display:grid;place-items:center;grid-row:span 2}.tiles li:nth-child(even) .ic{background:var(--ink);color:#fff}
+.tiles b{font:600 16px/1.3 Poppins,sans-serif}.tiles small{font-size:13px;color:var(--gris)}
+.seg{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}.seg i{height:5px;border-radius:3px;background:#e6e6ea}.seg i.on{background:var(--red)}
+@media(max-width:940px){.sk .w{grid-template-columns:1fr}}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.tiles{grid-template-columns:1fr}}
+</style>
+<section class="sk"><div class="w">
+  <div><p class="eye">Mes points forts</p><h2>Des technologies utilisées sur de vrais projets</h2><p>Chaque trait rouge correspond à un projet ou un stage.</p><a class="btn o" href="#competences">Toutes mes compétences<svg class="i"><use href="#arr"/></svg></a></div>
+  <ul class="tiles">
+    <li><span class="ic"><svg class="i"><use href="#chat"/></svg></span><b>Python et IA</b><small>4 projets et stages</small><span class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    <li><span class="ic"><svg class="i"><use href="#shield"/></svg></span><b>Tests automatisés</b><small>4 projets et stages</small><span class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    <li><span class="ic"><svg class="i"><use href="#coin"/></svg></span><b>C# et .NET</b><small>3 projets</small><span class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+    <li><span class="ic"><svg class="i"><use href="#phone"/></svg></span><b>Flutter</b><small>3 projets et stages</small><span class="seg"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+    <li><span class="ic"><svg class="i"><use href="#tools"/></svg></span><b>Angular</b><small>2 projets et stages</small><span class="seg"><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+    <li><span class="ic"><svg class="i"><use href="#box"/></svg></span><b>Java et Spring Boot</b><small>1 projet, 7 services</small><span class="seg"><i class="on"></i><i></i><i></i><i></i></span></li>
+  </ul>
+</div></section>
+
+<style>
+.ab .w{display:grid;grid-template-columns:minmax(0,1.050fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.pc{position:relative;padding:34px 26px 58px}
+.pc>svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.ecr{position:relative;background:var(--ink);border-radius:16px 16px 4px 4px;padding:12px;box-shadow:0 22px 44px #13151b33}
+.ecr pre{margin:0;background:#1b1e27;border-radius:8px;padding:18px 16px;overflow-x:auto;color:#e9eaf0;font:500 13px/1.750 ui-monospace,"SF Mono",Consolas,monospace}
+.ecr .k{color:#ff8b94}.ecr .f{color:#fff;font-weight:700}.ecr .s{color:#f5c6a5}.ecr .c{color:#a9adbb}
+.soc2{position:relative;height:15px;margin-inline:-22px;border-radius:3px 3px 14px 14px;background:linear-gradient(#d5d6dc,#a9abb5)}.soc2::before{content:"";position:absolute;left:42%;right:42%;top:0;height:6px;border-radius:0 0 6px 6px;background:#92949f}
+.bad{position:absolute;left:6px;bottom:6px;background:#fff;border-radius:16px;padding:13px 20px 13px 14px;box-shadow:0 12px 30px #13151b2e;display:flex;gap:12px;align-items:center;font-size:14px;line-height:1.35}.bad b{display:block;font:700 19px/1.2 Poppins,sans-serif}.bad .r{width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center}
+.pc .main{position:absolute;right:10px;bottom:0;font-size:24px;line-height:1;transform:rotate(-4deg)}
+.ab .t>p:not(.eye){color:var(--gris);margin:16px 0 22px;font-size:17px}
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-block:1px solid var(--trait);padding-block:18px;margin-bottom:20px}.st dt{font:700 34px/1 Poppins,sans-serif;color:var(--red)}.st dd{font-size:15px;margin-top:6px}
+.st div{display:flex;flex-direction:column}
+.fa{display:grid;gap:10px;margin-bottom:24px;font-size:15px}.fa li{display:flex;gap:11px}.fa .i{color:var(--red);margin-top:2px}.fa a{color:inherit;overflow-wrap:anywhere}
+@media(max-width:880px){.ab .w{grid-template-columns:1fr}.ab .t{order:-1}}
+@media(max-width:480px){.pc{padding-inline:14px}.pc .main{font-size:20px}.soc2{margin-inline:-10px}.bad{padding-right:14px}}
+</style>
+<section class="ab" id="apropos"><div class="w">
+  <div class="pc">
+    <svg class="bg" viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true"><path d="M70 60C150-14 420-10 500 40c86 54 120 190 84 290-30 82-150 100-290 96C160 422 46 420 18 320-6 230 0 124 70 60z" fill="#ececf0"/><path d="M430 16c110 14 170 120 166 220-4 92-46 160-130 176-40-90-30-170-60-240-24-60-36-120 24-156z" fill="#dd0f1f"/></svg>
+    <div class="ecr"><pre><span class="k">@Scheduled</span>(fixedDelayString = <span class="s">"60000"</span>)
+<span class="k">public void</span> <span class="f">verifierAbsences</span>() {
+  <span class="k">int</span> nb = serviceTicket
+    .marquerAbsentsAutomatiquement(
+        delaiAbsenceMinutes);
+  <span class="k">if</span> (nb &gt; 0) {
+    log.info(<span class="s">"{} client(s) absent(s)"</span>, nb);
+  }
+}</pre></div><div class="soc2"></div>
+    <div class="bad"><span class="r"><svg class="i"><use href="#case"/></svg></span><span><b>3 stages</b>depuis 2024</span></div>
+    <p class="main">d'après BarberFlow</p>
+  </div>
+  <div class="t">
+    <p class="eye">À propos</p>
+    <h2>Du premier écran jusqu'aux tests</h2>
+    <p>En 5e année de génie logiciel à l'EPI Sousse, j'ai fait trois stages : développement full stack, intelligence artificielle, interfaces web et mobiles. Je suis à l'aise du frontend Angular aux API REST en ASP.NET Core ou Laravel, ainsi qu'en Python pour la data et l'IA.</p>
+    <dl class="st"><div><dt>10</dt><dd>projets présentés</dd></div><div><dt>72</dt><dd>tests sur BuvetteCampus</dd></div><div><dt>4</dt><dd>certifications</dd></div></dl>
+    <ul class="fa"><li><svg class="i"><use href="#cal"/></svg>Stage PFE de 6 mois, à partir de février 2027</li><li><svg class="i"><use href="#pin"/></svg>Sousse, Tunisie</li><li><svg class="i"><use href="#lang"/></svg>Arabe (langue maternelle), français (courant), anglais (intermédiaire)</li></ul>
+    <a class="btn" href="#contact">Travaillons ensemble<svg class="i"><use href="#arr"/></svg></a>
+  </div>
+</div></section>
+
+<style>
+.prj{background:var(--fond)}
+.hd{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;justify-content:space-between;margin-bottom:26px}.hd p:not(.eye){color:var(--gris);margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{min-height:44px;padding:8px 16px;border-radius:99px;border:1px solid #d3d4da;background:#fff;font:500 14px Inter,sans-serif;color:var(--ink);cursor:pointer}.chips button:hover{border-color:var(--red)}.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-bottom:18px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pj{position:relative;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 26px #13151b10;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.pj:hover{transform:translateY(-3px);box-shadow:0 14px 34px #13151b20}
+.im{height:184px;position:relative;overflow:hidden;display:grid;place-items:center}
+.ft{display:flex;gap:12px;align-items:center;padding:16px 16px 18px;margin-top:auto}.ft div{flex:1}.ft p{font-size:14px;color:var(--gris);line-height:1.4;margin-top:3px}
+.go{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--red);background:#fff;color:var(--red);display:grid;place-items:center;cursor:pointer;flex:none}.go::after{content:"";position:absolute;inset:0;border-radius:18px}.pj:hover .go{background:var(--red);color:#fff}.go:focus-visible{outline:0}.go:focus-visible::after{outline:3px solid var(--ink);outline-offset:-3px}
+.g3 .pj{padding:20px 4px 2px}.g3 .hx{display:flex;gap:14px;align-items:center;padding:0 16px}.hx .ic{width:48px;height:48px;border-radius:14px;background:var(--rose);color:var(--red);display:grid;place-items:center;flex:none}.hx p{font-size:14px;color:var(--gris);line-height:1.4}.g3 .ds{padding:12px 16px 0;font-size:15px}
+.i1{background:var(--ink)}.i1 svg,.i4 svg{width:100%;height:100%}.i2{background:var(--rose);align-content:center;gap:7px}.i2 span{border-radius:9px;text-align:center;font:600 14px/1 Poppins,sans-serif;padding:12px 0;color:#fff}.i2 span:nth-child(1){width:92px;background:var(--ink)}.i2 span:nth-child(2){width:150px;background:#ee5a66;color:var(--ink)}.i2 span:nth-child(3){width:212px;background:var(--red)}
+.i3{background:radial-gradient(circle at 50% 40%,#ff5a66,#dd0f1f 65%,#b30a17)}.vue{background-size:600% 600%;background-repeat:no-repeat}.i3 .vue{width:214px;height:214px;margin-top:-6px}
+.i4{background:#fff;border-bottom:1px solid var(--trait);align-content:center;padding:0 20px}.i4 div{white-space:nowrap;display:grid;grid-template-columns:82px minmax(0,1fr);gap:10px;align-items:center;width:100%;font-size:13px;line-height:2}.i4 i{display:block;height:12px;border-radius:6px;background:#c9cad1}.i4 .m i{background:var(--red)}
+@media(max-width:1060px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.g4,.g3{grid-template-columns:1fr}}
+</style>
+<section class="prj" id="projets"><div class="w">
+  <div class="hd"><div><p class="eye">Mes réalisations</p><h2>Projets</h2><p>Projets académiques. Ouvrez une carte pour voir le détail technique.</p></div>
+    <div class="chips" role="group" aria-label="Filtrer les projets"><button id="f-tous" data-f="" aria-pressed="true">Tous</button><button id="f-back" data-f="backend" aria-pressed="false">Backend</button><button id="f-ia" data-f="ia" aria-pressed="false">IA et data</button><button id="f-qa" data-f="qa" aria-pressed="false">Tests et QA</button><button id="f-web" data-f="web" aria-pressed="false">Web et mobile</button></div></div>
+  <div class="g4">
+    <article class="pj" data-c="backend"><div class="im i1"><svg viewBox="0 0 290 184" aria-hidden="true"><g fill="none" stroke="#7b7f8e" stroke-width="2"><path d="M96 92h24M176 92c18 0 12-46 32-46M176 92h32M176 92c18 0 12 46 32 46"/></g><rect x="28" y="72" width="68" height="40" rx="11" fill="#fff"/><rect x="120" y="66" width="56" height="52" rx="13" fill="#dd0f1f"/><g fill="#2b2f3b" stroke="#5b6070"><rect x="208" y="31" width="56" height="30" rx="9"/><rect x="208" y="77" width="56" height="30" rx="9"/><rect x="208" y="123" width="56" height="30" rx="9"/></g><g stroke="#dd0f1f" stroke-width="3" stroke-linecap="round"><path d="M42 86h40"/></g><g stroke="#13151b" stroke-width="3" stroke-linecap="round" opacity=".5"><path d="M42 97h26"/></g><path d="M148 79l11 5v9c0 7-5 11-11 13-6-2-11-6-11-13v-9z" fill="none" stroke="#fff" stroke-width="2.500" stroke-linejoin="round"/><g fill="#ff8b94"><circle cx="220" cy="46" r="3.500"/><circle cx="220" cy="92" r="3.500"/><circle cx="220" cy="138" r="3.500"/></g><g stroke="#c9cad1" stroke-width="3" stroke-linecap="round"><path d="M231 46h20M231 92h20M231 138h20"/></g></svg></div><div class="ft"><div><h3>BarberFlow</h3><p>File d'attente virtuelle, 7 microservices</p></div><button class="go" data-d="barber" aria-label="Détails de BarberFlow"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="qa"><div class="im i2" aria-hidden="true"><span>3 E2E</span><span>23 intégration</span><span>46 unitaires</span></div><div class="ft"><div><h3>BuvetteCampus</h3><p>Stratégie de tests et qualité logicielle</p></div><button class="go" data-d="buvette" aria-label="Détails de BuvetteCampus"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="web"><div class="im i3"><div class="vue" id="vue1" role="img" aria-label="Burger en 3D qui tourne, issu de l'application"></div></div><div class="ft"><div><h3>Foodly 3D</h3><p>Application mobile, plats en 3D</p></div><button class="go" data-d="foodly" aria-label="Détails de Foodly 3D"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="ia"><div class="im i4" aria-hidden="true"><div class="m">Étudiants<i style="width:74.700%"></i></div><div class="m">Retraités<i style="width:66.300%"></i></div><div>Sans emploi<i style="width:56.600%"></i></div><div>Cadres<i style="width:50.700%"></i></div><div>Ouvriers<i style="width:36.400%"></i></div></div><div class="ft"><div><h3>Campagne bancaire</h3><p>Prédiction de souscription, XGBoost</p></div><button class="go" data-d="banque" aria-label="Détails de Campagne bancaire"><svg class="i"><use href="#arr"/></svg></button></div></article>
+  </div>
+  <div class="g3">
+    <article class="pj" data-c="ia backend web"><div class="hx"><span class="ic"><svg class="i"><use href="#doc"/></svg></span><div><h3>Plateforme RAG</h3><p>PFA en binôme</p></div></div><p class="ds">Recherche dans des documents administratifs, avec des réponses générées par un LLM.</p><div class="ft"><div><p>Angular, .NET, Python</p></div><button class="go" data-d="rag" aria-label="Détails de Plateforme RAG"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="ia"><div class="hx"><span class="ic"><svg class="i"><use href="#chat"/></svg></span><div><h3>CrédiBot</h3><p>Août 2025</p></div></div><p class="ds">Quatre stratégies de raisonnement par LLM comparées sur des demandes de crédit.</p><div class="ft"><div><p>LangChain, Gemini, Streamlit</p></div><button class="go" data-d="credibot" aria-label="Détails de CrédiBot"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="backend"><div class="hx"><span class="ic"><svg class="i"><use href="#coin"/></svg></span><div><h3>GestionCagnotte</h3><p>Janvier 2026</p></div></div><p class="ds">API REST de 20 points d'accès pour gérer des cagnottes et leurs contributions.</p><div class="ft"><div><p>ASP.NET Core 8, SQL Server</p></div><button class="go" data-d="cagnotte" aria-label="Détails de GestionCagnotte"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="backend qa"><div class="hx"><span class="ic"><svg class="i"><use href="#box"/></svg></span><div><h3>CatalogAPI</h3><p>TP DevOps, décembre 2026</p></div></div><p class="ds">API de catalogue testée et compilée automatiquement à chaque push.</p><div class="ft"><div><p>.NET 9, Docker, GitHub Actions</p></div><button class="go" data-d="catalog" aria-label="Détails de CatalogAPI"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="web"><div class="hx"><span class="ic"><svg class="i"><use href="#phone"/></svg></span><div><h3>Calendrier féminin</h3><p>Avril 2025</p></div></div><p class="ds">Application mobile de suivi du cycle, avec rappels sur le téléphone.</p><div class="ft"><div><p>Flutter, Dart</p></div><button class="go" data-d="cycle" aria-label="Détails de Calendrier féminin"><svg class="i"><use href="#arr"/></svg></button></div></article>
+    <article class="pj" data-c="web backend"><div class="hx"><span class="ic"><svg class="i"><use href="#bag"/></svg></span><div><h3>Commande de repas</h3><p>Septembre 2025</p></div></div><p class="ds">Vitrine, panier, interface d'administration et API avec envoi d'images.</p><div class="ft"><div><p>React, Node.js, MongoDB</p></div><button class="go" data-d="repas" aria-label="Détails de Commande de repas"><svg class="i"><use href="#arr"/></svg></button></div></article>
+  </div>
+</div></section>
+
+<style>
+.ex ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative;margin-top:34px}.ex ol::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--trait)}
+.ex li.s{position:relative;padding-top:40px}.ex li.s::before{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--red);border:5px solid #fff;box-shadow:0 0 0 2px var(--red)}
+.ex time{color:var(--red);font-weight:600;font-size:15px}.ex h3{font-size:20px;margin:6px 0 2px}.ex .o{font-size:15px;font-weight:500}.ex p.d{color:var(--gris);margin:12px 0 16px}
+@media(max-width:880px){.ex ol{grid-template-columns:1fr}.ex ol::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}.ex li.s{padding:0 0 0 40px}}
+</style>
+<section class="ex" id="experience"><div class="w">
+  <p class="eye">Expérience</p><h2>Trois stages, trois métiers</h2>
+  <ol>
+    <li class="s"><time>Juillet à septembre 2026</time><h3>Développeuse full stack</h3><p class="o">CREATIVE DMS, Monastir</p><p class="d">Application web Angular et Laravel 12 : conception des API REST, contribution à l'authentification sécurisée, matching entre étudiants et entreprises, tests unitaires et d'intégration.</p><ul class="tags"><li>Angular</li><li>Laravel 12</li><li>TypeScript</li><li>MySQL</li><li>GitLab</li></ul></li>
+    <li class="s"><time>Août à septembre 2025</time><h3>Stagiaire IA et LLM</h3><p class="o">PROXYM, Sousse</p><p class="d">Comparaison de stratégies de Chain-of-Thought : qualité, cohérence, explicabilité et fiabilité des réponses. Application à l'évaluation de dossiers de crédit, avec analyse des limites.</p><ul class="tags"><li>Python</li><li>LangChain</li><li>Google Gemini</li><li>RAG</li><li>Streamlit</li></ul></li>
+    <li class="s"><time>Juin à août 2024</time><h3>Stagiaire développeuse</h3><p class="o">3DWAVE, Sousse</p><p class="d">Stage d'initiation : deux interfaces Flutter pour des applications mobile et web, corrections de bugs et améliorations au sein d'une équipe Agile/Scrum.</p><ul class="tags"><li>Flutter</li><li>Dart</li><li>Android Studio</li></ul></li>
+  </ol>
+</div></section>
+
+<style>
+.cp{background:var(--fond)}.cp .w{display:grid;grid-template-columns:minmax(0,1.350fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.cp dl{margin-top:22px}.cp dl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid #dcdde3;align-items:center}.cp dt{font:600 15px/1.35 Poppins,sans-serif}.cp .tags li{background:#fff}
+.box{background:#fff;border-radius:20px;padding:clamp(20px,2.500vw,28px);box-shadow:0 8px 26px #13151b10}.box+.box{margin-top:18px}.box h3{font-size:20px;margin-bottom:14px}
+.ce li{display:flex;gap:14px;align-items:center;padding:10px 0;font-size:14px;line-height:1.4;color:var(--gris)}.ce b,.fo b{display:block;font-weight:600;font-size:15px;color:var(--ink)}.ce .ic{width:42px;height:42px;border-radius:12px;background:var(--rose);color:var(--red);display:grid;place-items:center;flex:none}
+.fo li{padding:9px 0;font-size:15px;color:var(--gris);line-height:1.45}.fo time{color:var(--red);font-weight:600;font-size:14px}
+@media(max-width:940px){.cp .w{grid-template-columns:1fr}}@media(max-width:520px){.cp dl div{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="cp" id="competences"><div class="w">
+  <div><p class="eye">Compétences</p><h2>Ma boîte à outils</h2>
+    <dl>
+      <div><dt>Langages</dt><dd><ul class="tags"><li>C#</li><li>Java</li><li>Python</li><li>TypeScript</li><li>PHP</li><li>Dart</li><li>SQL</li></ul></dd></div>
+      <div><dt>Frontend et mobile</dt><dd><ul class="tags"><li>Angular</li><li>PrimeNG</li><li>React</li><li>Flutter</li></ul></dd></div>
+      <div><dt>Backend</dt><dd><ul class="tags"><li>ASP.NET Core</li><li>Entity Framework Core</li><li>Spring Boot</li><li>Spring Security</li><li>Laravel</li><li>Node.js</li><li>API REST</li><li>JWT</li></ul></dd></div>
+      <div><dt>IA générative</dt><dd><ul class="tags"><li>LLM</li><li>RAG</li><li>LangChain</li><li>Google Gemini</li><li>Prompt engineering</li></ul></dd></div>
+      <div><dt>Data</dt><dd><ul class="tags"><li>Pandas</li><li>scikit-learn</li><li>XGBoost</li><li>Streamlit</li><li>Jupyter Notebook</li><li>Power BI</li></ul></dd></div>
+      <div><dt>Bases de données</dt><dd><ul class="tags"><li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li><li>MongoDB</li><li>Cloud Firestore</li></ul></dd></div>
+      <div><dt>Tests et qualité</dt><dd><ul class="tags"><li>Tests unitaires</li><li>Tests d'intégration</li><li>Tests E2E</li><li>Jest</li><li>Playwright</li><li>Testcontainers</li><li>Supertest</li><li>Postman</li><li>ESLint</li></ul></dd></div>
+      <div><dt>DevOps et méthodes</dt><dd><ul class="tags"><li>Docker</li><li>GitHub Actions</li><li>Git</li><li>GitLab</li><li>Swagger</li><li>Agile/Scrum</li><li>Clean Architecture</li><li>UML</li></ul></dd></div>
+      <div><dt>Savoir-être</dt><dd><ul class="tags"><li>Rigueur</li><li>Esprit d'analyse</li><li>Autonomie</li><li>Travail en équipe</li><li>Adaptation</li></ul></dd></div>
+    </dl></div>
+  <div>
+    <div class="box ce"><h3>Certifications</h3><ul><li><span class="ic"><svg class="i"><use href="#box"/></svg></span><span><b>Azure Fundamentals</b>Microsoft</span></li><li><span class="ic"><svg class="i"><use href="#branch"/></svg></span><span><b>CCNA 1 et 2</b>Cisco</span></li><li><span class="ic"><svg class="i"><use href="#award"/></svg></span><span><b>Introduction to Deep Learning</b>NVIDIA</span></li><li><span class="ic"><svg class="i"><use href="#bars"/></svg></span><span><b>Power BI</b>Alison, 2026</span></li></ul></div>
+    <div class="box fo"><h3>Formation</h3><ol><li><time>2024 – 2027</time><b>Cycle ingénieur en génie logiciel</b>École Pluridisciplinaire Internationale (EPI), Sousse</li><li><time>2022 – 2024</time><b>Cycle préparatoire intégré</b>EPI, Sousse</li><li><time>2022</time><b>Baccalauréat scientifique</b>Lycée de Teboulba, Monastir</li></ol></div>
+  </div>
+</div></section>
+
+<style>
+.ct{padding-block:clamp(36px,5vw,64px) 28px}
+.band{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:28px;padding:clamp(30px,4.500vw,56px) clamp(22px,6vw,84px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center}
+.band>svg{position:absolute;inset:0;width:100%;height:100%}.band>div{position:relative}
+.band p{color:#d5d7df;margin-top:10px;max-width:52ch}.band .ml{display:block;font:600 clamp(18px,2.300vw,24px)/1.3 Poppins,sans-serif;color:#fff;margin-top:16px;overflow-wrap:anywhere}.band .te{color:#d5d7df;font-size:15px}
+.band .b{display:grid;gap:10px}.band .btn.o{background:transparent;color:#fff;border-color:#ffffff70}.band .btn.o:hover{border-color:#fff}
+footer{padding:6px 0 34px}footer .w{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}footer .soc a{font-size:15px}
+@media(max-width:760px){.band{grid-template-columns:1fr;padding-top:46px;background:radial-gradient(circle at 100% 0,var(--red) 0 48px,transparent 49px),var(--ink)}.band>svg{display:none}}
+</style>
+<section class="ct" id="contact"><div class="w"><div class="band">
+  <svg viewBox="0 0 1160 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h120C100 60 40 80 30 150S60 270 0 300z" fill="#dd0f1f"/><path d="M1160 300h-190c20-60 90-50 120-110S1110 60 1160 40z" fill="#dd0f1f"/></svg>
+  <div><h2>Un stage à proposer ?</h2><p>Je cherche un stage PFE de 6 mois à partir de février 2027 : full stack, backend, IA ou tests et qualité logicielle.</p><span class="ml">lahmarons8@gmail.com</span><span class="te">+216 52 078 297</span></div>
+  <div class="b"><a class="btn" href="mailto:lahmarons8@gmail.com?subject=Stage%20PFE"><svg class="i"><use href="#mail"/></svg>Écrire un e-mail</a><button class="btn o" id="copier" type="button"><svg class="i"><use href="#copy"/></svg><span aria-live="polite">Copier l'adresse</span></button><a class="btn o" href="cv-ons-lahmar.pdf" download><svg class="i"><use href="#dl"/></svg>Mon CV</a></div>
+</div></div></section>
+</main>
+
+<footer><div class="w"><a class="logo" href="#accueil"><svg aria-hidden="true"><use href="#ol"/></svg><span>Ons Lahmar<small>Portfolio, 2026</small></span></a><div class="soc"><a href="https://github.com/lahmarons"><svg class="i"><use href="#branch"/></svg>GitHub</a><a href="https://www.linkedin.com/in/lahmarons"><svg class="i"><use href="#link"/></svg>LinkedIn</a><a href="mailto:lahmarons8@gmail.com"><svg class="i"><use href="#mail"/></svg>E-mail</a></div></div></footer>
+
+<style>
+dialog{border:0;border-radius:24px;padding:0;width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 32px);color:var(--ink);box-shadow:0 30px 90px #0007;overflow:auto}dialog::backdrop{background:#13151bb3}
+.dl{padding:clamp(20px,3.500vw,38px)}.dl header{display:flex;gap:16px;align-items:start;margin-bottom:14px}.dl header div{flex:1}.dl h2{font-size:clamp(23px,3vw,30px)}.dl header p{color:var(--red);font-weight:600;font-size:15px;margin-top:4px}
+.cl{width:44px;height:44px;border-radius:50%;border:0;background:var(--fond);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}.cl:hover{background:var(--red);color:#fff}
+.dl .pt{display:grid;gap:9px;margin:18px 0}.dl .pt li{position:relative;padding-left:20px;color:var(--gris)}.dl .pt li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.pied{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}.pv{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;color:var(--gris)}
+.arc{overflow-x:auto;background:var(--fond);border-radius:16px;padding:14px;margin-top:18px}.arc svg{width:100%;min-width:600px;height:auto;font:500 14px Inter,sans-serif}
+.qa{display:grid;grid-template-columns:minmax(0,1.100fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:20px}.pyr{display:grid;gap:8px;justify-items:center}.pyr li{border-radius:13px;padding:12px;text-align:center;font-size:14px;line-height:1.35;color:#fff;background:var(--red);width:100%}.pyr b{display:block;font:600 16px/1.3 Poppins,sans-serif}.pyr li:nth-child(1){width:60%;background:var(--ink)}.pyr li:nth-child(2){width:80%;background:#ffc9cd;color:var(--ink)}
+.kp div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--trait);font-size:15px}.kp div:first-child{border:0}.kp dt{font:700 31px/1 Poppins,sans-serif;color:var(--red);white-space:nowrap}
+.ra{background:var(--fond);border-radius:16px;padding:18px;margin-top:18px;display:grid;gap:8px}.ra div{display:grid;grid-template-columns:100px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:15px}.ra i{height:15px;border-radius:8px;background:#b9bbc5}.ra .m i{background:var(--red)}.ra b{text-align:right;white-space:nowrap}.ra small{font-size:13px;color:var(--gris)}
+.fr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}.fr li{background:var(--fond);border-radius:14px;padding:16px;font-size:15px;color:var(--gris)}.fr b{display:block;font:600 16px/1.3 Poppins,sans-serif;color:var(--red);margin-bottom:4px}
+.fd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:26px;align-items:center}.t3{background:radial-gradient(circle at 50% 42%,#fff,#ffe3e5 70%,#ffc9cd);border-radius:20px;padding:10px;text-align:center;font-size:13px}.t3 .vue{width:100%;aspect-ratio:1;cursor:grab;touch-action:pan-y;user-select:none}.t3 .bar{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}.t3 button{min-height:44px;min-width:40px;padding:6px 9px;border:0;border-radius:12px;background:#fff;font:600 14px Inter,sans-serif;color:var(--ink);cursor:pointer;display:grid;place-items:center}.t3 button[aria-pressed=true]{background:var(--red);color:#fff}.t3 .g svg{transform:scaleX(-1)}
+@media(max-width:700px){.qa,.fd{grid-template-columns:1fr}.fr{grid-template-columns:1fr}}
+</style>
+<dialog id="d-barber" aria-labelledby="t-barber"><div class="dl"><header><div><h2 id="t-barber">BarberFlow</h2><p>File d'attente virtuelle pour salons de barbier, décembre 2026</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>Le client prend un ticket sans rendez-vous, suit sa position et son temps d'attente, puis reçoit une notification quand son tour approche. Backend découpé en sept services Spring Boot.</p>
+  <div class="arc" tabindex="0" role="img" aria-label="Architecture : le client passe par la gateway, qui route vers auth-service, salon-service, file-service et notification-service. file-service appelle salon-service par OpenFeign et publie ses événements dans RabbitMQ, lus par notification-service. Config Server et Eureka servent tous les services."><svg viewBox="0 0 660 262" aria-hidden="true" text-anchor="middle"><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 8 4 0 8z" fill="#13151b"/></marker></defs><g fill="none" stroke="#13151b" stroke-width="1.800" marker-end="url(#a)"><path d="M96 100h36"/><path d="M252 88c30-22 30-54 56-54"/><path d="M252 96c26-4 30-2 56-2"/><path d="M252 110c30 10 30 46 56 46"/><path d="M366 134v-14"/></g><g fill="none" stroke="#dd0f1f" stroke-width="1.800" stroke-dasharray="5 4"><path d="M424 156h34"/><path d="M546 156h26v-36"/></g><path d="m567 122 5-8 5 8z" fill="#dd0f1f"/><rect x="4" y="74" width="92" height="52" rx="12" fill="#fff" stroke="#c9cad1"/><rect x="134" y="68" width="118" height="64" rx="14" fill="#dd0f1f"/><g fill="#fff" stroke="#c9cad1"><rect x="310" y="14" width="114" height="40" rx="10"/><rect x="310" y="74" width="114" height="40" rx="10"/><rect x="310" y="136" width="114" height="40" rx="10"/><rect x="496" y="72" width="152" height="40" rx="10"/></g><rect x="460" y="136" width="86" height="40" rx="20" fill="#ffc9cd"/><g fill="#13151b"><text x="50" y="97">Borne et</text><text x="50" y="114">téléphone</text><text x="367" y="39">auth-service</text><text x="367" y="99">salon-service</text><text x="367" y="161">file-service</text><text x="572" y="97">notification-service</text><text x="503" y="161">RabbitMQ</text></g><g fill="#fff"><text x="193" y="96" font-weight="600">Gateway</text><text x="193" y="114">JWT, routage</text></g><text x="376" y="131" text-anchor="start" fill="#555966">OpenFeign</text><rect x="4" y="202" width="644" height="46" rx="12" fill="#13151b"/><text x="326" y="230" fill="#fff">Config Server et Eureka, communs à tous les services</text></svg></div>
+  <ul class="pt"><li>Verrouillage optimiste : deux barbiers ne peuvent pas appeler le même client au même moment.</li><li>Tâche planifiée : un client appelé qui ne se présente pas passe « absent » après 5 minutes, et son barbier redevient disponible.</li><li>Rôles admin et barbier vérifiés à la gateway, mots de passe hachés avec BCrypt.</li><li>Une base et des migrations Flyway par service métier.</li></ul>
+  <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Spring Cloud</li><li>RabbitMQ</li><li>JWT</li><li>Flyway</li><li>MySQL</li></ul>
+  <div class="pied"><a class="btn" href="https://github.com/lahmarons/BarBerQue"><svg class="i"><use href="#branch"/></svg>Voir le code</a></div></div></dialog>
+<dialog id="d-buvette" aria-labelledby="t-buvette"><div class="dl"><header><div><h2 id="t-buvette">BuvetteCampus</h2><p>Qualité logicielle et tests automatisés, décembre 2026</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>Application de cafétéria et spécification de 11 règles de gestion fournies. Travail réalisé : concevoir les tests à tous les niveaux, corriger le code là où il s'écartait des règles, puis automatiser les contrôles.</p>
+  <div class="qa"><ul class="pyr" aria-label="Pyramide des tests"><li><b>3 tests E2E</b>Playwright, navigateur</li><li><b>23 tests d'intégration</b>Supertest, Testcontainers, PostgreSQL</li><li><b>46 tests unitaires</b>Jest, règles de gestion et cas limites</li></ul><dl class="kp"><div><dt>72</dt><dd>tests automatisés au total</dd></div><div><dt>100&nbsp;%</dt><dd>de couverture sur la logique métier, 89&nbsp;% sur l'ensemble du code</dd></div><div><dt>11</dt><dd>écarts à la spécification corrigés</dd></div></dl></div>
+  <ul class="pt"><li>Tests dérivés de la spécification, avec les valeurs limites : montants minimum et maximum, plafond du solde, stock demandé en totalité.</li><li>Service testé seul grâce à des doublures du dépôt de données et de l'envoi d'e-mails, y compris quand l'envoi échoue.</li><li>Base PostgreSQL jetable démarrée dans Docker et remise à zéro avant chaque test d'intégration.</li><li>Intégration continue : ESLint, puis tests unitaires et d'intégration avec couverture, à chaque push et pull request.</li></ul>
+  <ul class="tags"><li>Jest</li><li>Playwright</li><li>Testcontainers</li><li>Supertest</li><li>ESLint</li><li>GitHub Actions</li><li>Node.js</li><li>PostgreSQL</li></ul>
+  <div class="pied"><span class="pv"><svg class="i"><use href="#lock"/></svg>Code source privé</span></div></div></dialog>
+<dialog id="d-foodly" aria-labelledby="t-foodly"><div class="dl"><header><div><h2 id="t-foodly">Foodly 3D</h2><p>Application Flutter de commande de repas, décembre 2026</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <div class="fd"><div><p>Découvrir des restaurants, faire tourner chaque plat en 3D avant de le choisir, commander, puis suivre la livraison. Comptes et commandes sont dans Firebase, synchronisés en temps réel.</p>
+  <ul class="pt"><li>17 plats en 3D, générés par des scripts Python et affichés sans connexion.</li><li>Architecture MVVM, avec une version Firebase et une version en mémoire pour les tests.</li><li>E-mail vérifié ou connexion Google ; les règles Firestore limitent chacun à ses propres données.</li><li>50 tests écrits sur les ViewModels, les écrans et les fichiers 3D.</li><li>Paiement et livraison simulés.</li></ul></div>
+  <div class="t3"><div class="vue" id="vue2" role="img" aria-label="Burger en 3D, à faire tourner"></div><div class="bar"><button class="g" id="t-g" aria-label="Tourner vers la gauche"><svg class="i"><use href="#rot"/></svg></button><button id="p-burger" data-p="burger" aria-pressed="true">Burger</button><button id="p-eclairs" data-p="eclairs" aria-pressed="false">Éclairs</button><button id="p-makis" data-p="makis" aria-pressed="false">Makis</button><button id="t-d" aria-label="Tourner vers la droite"><svg class="i"><use href="#rot"/></svg></button></div>Glissez pour faire tourner le plat.</div></div>
+  <ul class="tags" style="margin-top:18px"><li>Flutter</li><li>Dart</li><li>MVVM</li><li>Provider</li><li>Firebase Auth</li><li>Cloud Firestore</li><li>3D (GLB)</li></ul>
+  <div class="pied"><a class="btn" href="https://github.com/lahmarons/foodly_3d"><svg class="i"><use href="#branch"/></svg>Voir le code</a></div></div></dialog>
+<dialog id="d-banque" aria-labelledby="t-banque"><div class="dl"><header><div><h2 id="t-banque">Réponse à une campagne bancaire</h2><p>Classification avec XGBoost, janvier 2026</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>Prédire quels clients souscriront un dépôt à terme. Le modèle classe correctement 86,4&nbsp;% des 2 233 clients du jeu de test, sur 11 162 clients au total.</p>
+  <div class="ra"><h3>Les étudiants et les retraités souscrivent le plus</h3><div class="m"><span>Étudiants</span><i style="width:74.700%"></i><b>74,7 %</b></div><div class="m"><span>Retraités</span><i style="width:66.300%"></i><b>66,3 %</b></div><div><span>Sans emploi</span><i style="width:56.600%"></i><b>56,6 %</b></div><div><span>Cadres</span><i style="width:50.700%"></i><b>50,7 %</b></div><div><span>Ouvriers</span><i style="width:36.400%"></i><b>36,4 %</b></div><small>Taux de souscription observé, 5 des 12 catégories du jeu de données</small></div>
+  <ul class="pt"><li>Exploration des données : âge, profession, niveau d'études, corrélations.</li><li>Encodage des variables catégorielles, découpage 80/20 stratifié.</li><li>Sur les clients qui souscrivent : précision de 84&nbsp;% et rappel de 89&nbsp;%.</li></ul>
+  <ul class="tags"><li>Python</li><li>XGBoost</li><li>scikit-learn</li><li>Pandas</li><li>Seaborn</li></ul>
+  <div class="pied"><a class="btn" href="https://github.com/lahmarons/ML-project"><svg class="i"><use href="#branch"/></svg>Voir le code</a></div></div></dialog>
+<dialog id="d-rag" aria-labelledby="t-rag"><div class="dl"><header><div><h2 id="t-rag">Plateforme de recherche documentaire RAG</h2><p>Projet de fin d'année (PFA), en binôme</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>Recherche dans des documents administratifs, avec des réponses générées à partir des passages retrouvés.</p>
+  <ul class="pt"><li>Backend .NET organisé en Clean Architecture : citoyens, agents, demandes et documents.</li><li>Interface Angular avec les composants PrimeNG.</li><li>Service RAG en Python (FastAPI) : recherche des passages avec FAISS, réponse rédigée par un modèle local lancé avec Ollama.</li></ul>
+  <ul class="tags"><li>Angular</li><li>PrimeNG</li><li>.NET</li><li>Clean Architecture</li><li>Python</li><li>FastAPI</li><li>FAISS</li><li>RAG</li><li>LLM</li></ul>
+  <div class="pied"><a class="btn" href="https://github.com/lahmarons/PPlateforme-admin-RAG"><svg class="i"><use href="#branch"/></svg>Voir le code du binôme</a></div></div></dialog>
+<dialog id="d-credibot" aria-labelledby="t-credibot"><div class="dl"><header><div><h2 id="t-credibot">CrédiBot</h2><p>Raisonnement par LLM sur des demandes de crédit, août 2025</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>Quatre prototypes de chat qui analysent la même demande avec une stratégie de raisonnement différente, pour les comparer.</p>
+  <ul class="fr"><li><b>Zero-shot</b>Raisonnement étape par étape, sans exemple.</li><li><b>Few-shot</b>Deux exemples de décisions fournis au modèle.</li><li><b>Self-consistency</b>Cinq raisonnements, puis vote majoritaire.</li><li><b>ReAct</b>Cycles réflexion, action et observation.</li></ul>
+  <ul class="tags" style="margin-top:18px"><li>Python</li><li>LangChain</li><li>Google Gemini</li><li>Streamlit</li><li>Prompt engineering</li></ul></div></dialog>
+<dialog id="d-cagnotte" aria-labelledby="t-cagnotte"><div class="dl"><header><div><h2 id="t-cagnotte">GestionCagnotte</h2><p>Gestion de cagnottes en ligne, janvier 2026</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>API REST de 20 points d'accès pour gérer des cagnottes, des entreprises, des participants et leurs contributions, avec suivi du montant collecté.</p>
+  <ul class="pt"><li>Couches séparées : API, services, accès aux données (repositories) et domaine.</li><li>Règles métier avant chaque contribution : cagnotte et participant existants, montant positif, pas de doublon.</li><li>DTO avec AutoMapper, migrations appliquées au démarrage.</li></ul>
+  <ul class="tags"><li>C#</li><li>ASP.NET Core 8</li><li>Entity Framework Core</li><li>SQL Server</li><li>Swagger</li></ul>
+  <div class="pied"><a class="btn" href="https://github.com/lahmarons/GestionCagnotte"><svg class="i"><use href="#branch"/></svg>Voir le code</a></div></div></dialog>
+<dialog id="d-catalog" aria-labelledby="t-catalog"><div class="dl"><header><div><h2 id="t-catalog">CatalogAPI</h2><p>TP DevOps, décembre 2026</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>API de catalogue produits en .NET 9, lancée avec sa base SQL Server par Docker Compose. À chaque push, GitHub Actions compile puis exécute les tests unitaires et d'intégration.</p>
+  <ul class="tags" style="margin-top:18px"><li>.NET 9</li><li>Docker</li><li>GitHub Actions</li><li>SQL Server</li></ul>
+  <div class="pied"><a class="btn" href="https://github.com/lahmarons/CatalogAPI"><svg class="i"><use href="#branch"/></svg>Voir le code</a></div></div></dialog>
+<dialog id="d-cycle" aria-labelledby="t-cycle"><div class="dl"><header><div><h2 id="t-cycle">Calendrier féminin</h2><p>Application mobile, avril 2025</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>Suivi du cycle dans un calendrier : durée du cycle réglable, prochaine période calculée et rappels par notification sur le téléphone.</p>
+  <ul class="tags" style="margin-top:18px"><li>Flutter</li><li>Dart</li><li>Notifications locales</li></ul>
+  <div class="pied"><a class="btn" href="https://github.com/lahmarons/suivie-cycle"><svg class="i"><use href="#branch"/></svg>Voir le code</a></div></div></dialog>
+<dialog id="d-repas" aria-labelledby="t-repas"><div class="dl"><header><div><h2 id="t-repas">Commande de repas</h2><p>Application web, septembre 2025</p></div><button class="cl" aria-label="Fermer"><svg class="i"><use href="#x"/></svg></button></header>
+  <p>Vitrine avec menu par catégorie et panier, interface d'administration pour ajouter ou retirer des plats, et API avec envoi d'images.</p>
+  <ul class="tags" style="margin-top:18px"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul></div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+for(const b of $$('[data-d]'))b.addEventListener('click',()=>$('#d-'+b.dataset.d).showModal());
+for(const d of $$('dialog')){d.querySelector('.cl').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})}
+
+const filtres=$$('.chips button');
+for(const b of filtres)b.addEventListener('click',()=>{
+  for(const x of filtres)x.setAttribute('aria-pressed',x===b);
+  for(const c of $$('.pj'))c.hidden=!!b.dataset.f&&!c.dataset.c.split(' ').includes(b.dataset.f);
+  for(const g of $$('.g4,.g3'))g.hidden=!g.querySelector('.pj:not([hidden])');
+});
+
+const tour=v=>{const t={n:0,auto:!calme,vis:false,va(n){t.n=(n%36+36)%36;v.style.backgroundPosition=`${t.n%6*20}% ${Math.floor(t.n/6)*20}%`},plat(p){const i=new Image();i.onload=()=>v.style.backgroundImage=`url(${i.src})`;i.src=`plat-${p}.webp`}};
+  const oeil=new IntersectionObserver(e=>t.vis=e[0].isIntersecting);oeil.observe(v);setInterval(()=>{if(t.auto&&t.vis)t.va(t.n+1)},110);t.va(0);t.plat('burger');return t};
+tour($('#vue1'));
+const v2=$('#vue2'),t2=tour(v2),plats=$$('[data-p]');let pris=null;
+for(const b of plats)b.addEventListener('click',()=>{t2.plat(b.dataset.p);for(const x of plats)x.setAttribute('aria-pressed',x===b);v2.setAttribute('aria-label',`${b.textContent} en 3D, à faire tourner`)});
+$('#t-g').addEventListener('click',()=>{t2.auto=false;t2.va(t2.n-3)});$('#t-d').addEventListener('click',()=>{t2.auto=false;t2.va(t2.n+3)});
+v2.addEventListener('pointerdown',e=>{t2.auto=false;pris={x:e.clientX,n:t2.n};v2.setPointerCapture(e.pointerId)});
+v2.addEventListener('pointermove',e=>{if(pris)t2.va(pris.n+Math.round((e.clientX-pris.x)/9))});
+for(const t of ['pointerup','pointercancel'])v2.addEventListener(t,()=>pris=null);
+
+const liens=$$('.nav li a'),cibles=liens.map(a=>$(a.getAttribute('href')));
+const suivre=()=>{let k=0;cibles.forEach((c,i)=>{if(c.getBoundingClientRect().top<innerHeight*.35)k=i});liens.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',suivre,{passive:true});suivre();
+
+const cp=$('#copier'),lib=cp.querySelector('span');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('lahmarons8@gmail.com');lib.textContent='Adresse copiée'}catch{lib.textContent='Copie impossible'}setTimeout(()=>lib.textContent='Copier l\'adresse',2500)});
+}
+</script>
+</body>
+</html>
