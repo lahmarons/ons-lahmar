@@ -10,9 +10,10 @@ mes compétences et mon CV.
 
 | Fichier | Contenu |
 |---|---|
-| `index.html` | Toute la page |
+| `index.html` | Toute la page, avec les illustrations des projets dessinées en SVG |
 | `portrait.webp` | Photo |
 | `plat-*.webp` | Vues tournantes des plats 3D de [Foodly 3D](https://github.com/lahmarons/foodly_3d) |
+| `vue-*.webp` | Images fixes de deux autres plats 3D |
 | `cv-ons-lahmar.pdf` | CV à télécharger |
 
 Pour le voir en local, ouvrir `index.html` dans un navigateur. Chaque push sur `main` met le site à
